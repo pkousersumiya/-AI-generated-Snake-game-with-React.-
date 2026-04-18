@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "VT323", monospace;
+  --color-neon-cyan: #00FFFF;
+  --color-neon-magenta: #FF00FF;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+  color: var(--color-neon-cyan);
+  overflow-x: hidden;
+  font-family: var(--font-mono);
+}
+
+/* Custom Scrollbar for Glitch Aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-neon-magenta);
+}
